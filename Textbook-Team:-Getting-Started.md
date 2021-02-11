@@ -1,5 +1,3 @@
-# Textbook Team: Getting Started
-
 Are you an author or editor? You will need:
 
 - A GitHub account and access to this organisation
