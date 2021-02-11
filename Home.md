@@ -1,1 +1,1 @@
-Welcome to the molprog wiki!
+Welcome to the wiki of the Art of Molecular Programming!
